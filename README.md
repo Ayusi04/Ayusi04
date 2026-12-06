@@ -1,138 +1,163 @@
-<!-- =============== ANIMATED HEADER =============== -->
+<div align="center">
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301B76,100:00D4FF&height=200&section=header&text=AYUSI%20SHARMA&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Code%20%7C%20Create%20%7C%20Explore&descAlignY=58&descSize=18" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=AYUSI%20SHARMA&fontSize=65&fontColor=ffffff&fontAlignY=38&animation=twinkling&color=0:090014,50:251044,100:090014&desc=An%20experimental%20mind%20in%20a%20digital%20universe&descAlignY=60&descSize=16" width="100%"/>
 
-<!-- =============== TYPING INTRODUCTION =============== -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2500&pause=800&color=C8A2FF&center=true&vCenter=true&width=600&lines=First-year+B.Tech+CSE+student+%E2%9C%A6;Exploring+AI+%26+Machine+Learning+%E2%9C%A7;Turning+random+ideas+into+real+projects+%E2%98%86;Learning.+Experimenting.+Building.+%E2%9C%A8" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Ayusi+Sharma+%F0%9F%91%8B;First-Year+B.Tech+CSE+Student;Exploring+AI+%26+Software+Development;Creative+Mind+%7C+Curious+Developer;Turning+Ideas+Into+Reality." alt="Typing animation" />
-</p>
+<br/>
 
-<h3 align="center">✦ Curious mind. Creative ideas. Endless possibilities. ✦</h3>
+✦ &nbsp; CODE THE IDEAS &nbsp; ✦ &nbsp; CREATE THE IMPOSSIBLE &nbsp; ✦
 
-<!-- =============== PROFILE VIEWS =============== -->
+<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="150"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ayusi04&label=PROFILE+VIEWS&color=00D4FF&style=for-the-badge" />
-</p>
+</div>
 
 ---
 
-<!-- =============== ABOUT ME =============== -->
+<div align="center">
 
-<h2 align="center">◈ ABOUT ME</h2>
+### ⟡ 01 — A LITTLE ABOUT ME ⟡
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&height=100&lines=Computer+Science+Student+%7C+Creative+Thinker;Exploring+Technology+Beyond+the+Classroom;Learning+by+Building+Real+Projects;Curiosity+Driven.+Creativity+Focused." alt="About Me Animation" />
-</p>
+</div>
 
-<p align="center">
-  I'm <b>Ayusi Sharma</b>, a first-year Computer Science & Engineering student with an interest in technology, creative problem-solving and building things that make an impact.
-</p>
+```yaml
+name: Ayusi Sharma
+identity: B.Tech CSE Student
+universe: Technology & Creativity
 
-<p align="center">
-  I enjoy exploring new tools, experimenting with ideas and transforming concepts into practical digital experiences. I'm currently developing my foundations in programming while exploring the world of AI and modern web technologies.
-</p>
+currently:
+  - Exploring Artificial Intelligence
+  - Learning software development
+  - Experimenting with new ideas
+  - Building projects and joining hackathons
 
-### ✦ What I'm Exploring
+mindset: "Curiosity over perfection."
+```
 
-- 💻 Programming & Software Development
-- 🤖 Artificial Intelligence & Generative AI
-- 🌐 Web Development & Modern Technologies
-- 🎨 UI/UX Design & Digital Experiences
-- 🚀 Hackathons, Collaboration & Project Building
+<div align="center">
 
-### ✦ My Approach
+✧ I believe the best way to learn is to build something that doesn't exist yet. ✧
 
-- Learn by doing, not just observing.
-- Experiment, make mistakes and improve.
-- Stay curious about emerging technologies.
-- Build projects that solve meaningful problems.
-
-<p align="center">
-  <i>Currently learning, creating and finding my own path in tech.</i>
-</p>
+</div>
 
 ---
 
-<!-- =============== TECH STACK =============== -->
+<div align="center">
 
-<h2 align="center">◈ TECH STACK & TOOLS</h2>
+### ⟡ 02 — MY LITTLE DIGITAL UNIVERSE ⟡
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,html,css,js,react,nodejs,firebase,git,github,vscode&theme=dark&perline=6" />
-</p>
+*Some ideas escaped my imagination and became projects.*
 
----
+</div>
 
-<!-- =============== TOP REPOSITORIES =============== -->
+<table>
+<tr>
+<td width="50%" align="center">
 
-<h2 align="center">◈ MY REPOSITORIES</h2>
+### ✈️ SAFARLY
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Ideas+in+progress.;Projects+in+development.;Learning+through+building." alt="Repository section animation" />
-</p>
+<img src="https://img.shields.io/badge/AI--FIRST-TRAVEL_COMPANION-9B7EBD?style=for-the-badge"/>
 
-<p align="center">
-  <a href="https://github.com/Ayusi04?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE-ALL%20MY%20REPOSITORIES-00D4FF?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+An AI-first travel companion designed to make exploring India smarter, easier and more accessible.
 
-<p align="center">
-  <i>Explore my projects, experiments and development journey.</i>
-</p>
+[Explore Safarly](https://safarly-zenz.vercel.app)
 
----
+</td>
+<td width="50%" align="center">
 
-<!-- =============== GITHUB STATISTICS =============== -->
+### ✿ CUTSCENE
 
-<h2 align="center">◈ GITHUB STATISTICS</h2>
+<img src="https://img.shields.io/badge/CREATIVITY-PHOTO_FRAME_EDITOR-C49ACB?style=for-the-badge"/>
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ayusi04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayusi04&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF" />
-</p>
+A dreamy creative space for discovering pretty frames, editing photos and finding captions and songs.
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Ayusi04&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
-</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 
----
+### ⚡ HACKATHON BUDDY
 
-<!-- =============== CONNECT WITH ME =============== -->
+<img src="https://img.shields.io/badge/LEARN-BUILD-EXPERIMENT-8064A2?style=for-the-badge"/>
 
-<h2 align="center">◈ CONNECT WITH ME</h2>
+A beginner-friendly companion to help confused hackathon beginners understand technologies and turn ideas into working projects.
 
-<p align="center">
-  <a href="https://github.com/Ayusi04">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF" />
-  </a>
-  <a href="https://www.instagram.com/ayusisharma04/">
-    <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F" />
-  </a>
-  <a href="https://www.linkedin.com/in/ayusi-sharma-9564b4438/">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
-  </a>
-  <a href="mailto:ayusisharma04092008@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-  </a>
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- =============== FOOTER =============== -->
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Keep+Learning.+Keep+Building.;See+you+in+the+next+commit+%E2%9C%A8" alt="Footer animation" />
-</p>
+### ⟡ 03 — THE TOOLKIT ⟡
 
-<p align="center">
-  <i>"Building today. Becoming better every day."</i>
-</p>
+*Tools I'm learning, exploring and experimenting with.*
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:301B76,100:090979&height=120&section=footer&animation=twinkling" />
-</p>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,react,nodejs,firebase,html,css,tailwind,git,github,vscode&theme=dark&perline=7" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ⟡ 04 — TRANSMISSIONS FROM MY GITHUB ⟡
+
+<img src="https://github-readme-stats.vercel.app/api?username=Ayusi04&show_icons=true&hide_border=true&bg_color=090014&title_color=C8A2FF&icon_color=AA88FF&text_color=E6DDF5&rank_icon=github" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayusi04&layout=compact&hide_border=true&bg_color=090014&title_color=C8A2FF&text_color=E6DDF5" height="165"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Ayusi04&theme=midnight-purple&hide_border=true&background=090014&ring=C8A2FF&fire=E5B8FF&currStreakLabel=C8A2FF" width="80%"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayusi04&bg_color=090014&color=C8A2FF&line=9B72CF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### ⟡ 05 — MY DIGITAL FOOTPRINT ⟡
+
+<a href="https://github.com/Ayusi04">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_World-171321?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/ayusi-sharma-9564b4438/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-171321?style=for-the-badge&logo=linkedin&logoColor=9BBAFF"/>
+</a>
+
+<a href="https://instagram.com/ayusisharma04">
+<img src="https://img.shields.io/badge/Instagram-Behind_the_Scenes-171321?style=for-the-badge&logo=instagram&logoColor=E5A8FF"/>
+</a>
+
+<a href="mailto:ayusisharma04092008@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Say_Hello-171321?style=for-the-badge&logo=gmail&logoColor=FFAAAA"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Ayusi04&label=CURIOUS+VISITORS&color=8064A2&style=flat-square"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/l0HlNQ03J5JxX6lva/giphy.gif" width="170"/>
+
+### ✦ THE STORY IS STILL LOADING... ✦
+
+**Still learning. Still creating. Still becoming.**
+
+<sub>Made with curiosity, caffeine and countless ideas. ♡</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:251044,100:090014&height=120&section=footer"/>
+
+</div>
