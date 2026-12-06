@@ -1,163 +1,136 @@
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=AYUSI%20SHARMA&fontSize=65&fontColor=ffffff&fontAlignY=38&animation=twinkling&color=0:090014,50:251044,100:090014&desc=An%20experimental%20mind%20in%20a%20digital%20universe&descAlignY=60&descSize=16" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EEE5D5,50\:D8CBB8,100\:EEE5D5&height=130&section=header](https://capsule-render.vercel.app/api?type=waving\&color=0\:EEE5D5,50\:D8CBB8,100\:EEE5D5\&height=130\&section=header)"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2500&pause=800&color=C8A2FF&center=true&vCenter=true&width=600&lines=First-year+B.Tech+CSE+student+%E2%9C%A6;Exploring+AI+%26+Machine+Learning+%E2%9C%A7;Turning+random+ideas+into+real+projects+%E2%98%86;Learning.+Experimenting.+Building.+%E2%9C%A8" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=30&duration=3500&pause=1000&color=716B59&center=true&vCenter=true&width=650&lines=welcome+to+my+little+corner+of+the+internet+%E2%9C%BF;currently+collecting+ideas+%26+building+dreams+%E2%9C%A8;somewhere+between+code+and+creativity+%E2%99%A1](https://readme-typing-svg.demolab.com?font=Georgia\&size=30\&duration=3500\&pause=1000\&color=716B59\&center=true\&vCenter=true\&width=650\&lines=welcome+to+my+little+corner+of+the+internet+%E2%9C%BF;currently+collecting+ideas+%26+building+dreams+%E2%9C%A8;somewhere+between+code+and+creativity+%E2%99%A1)"/>
 
-<br/>
+\<img src="[https://media.giphy.com/media/3o7aD2d7hy9ktXNDP2/giphy.gif](https://media.giphy.com/media/3o7aD2d7hy9ktXNDP2/giphy.gif)" width="100"/>
 
-✦ &nbsp; CODE THE IDEAS &nbsp; ✦ &nbsp; CREATE THE IMPOSSIBLE &nbsp; ✦
+**a little creativity, a little curiosity, and a lot of unfinished ideas.**
 
-<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="150"/>
+`✿` `˚ ༘♡` `✧` `☁` `⋆｡°✩`
 
-</div>
-
----
-
-<div align="center">
-
-### ⟡ 01 — A LITTLE ABOUT ME ⟡
-
-</div>
-
-```yaml
-name: Ayusi Sharma
-identity: B.Tech CSE Student
-universe: Technology & Creativity
-
-currently:
-  - Exploring Artificial Intelligence
-  - Learning software development
-  - Experimenting with new ideas
-  - Building projects and joining hackathons
-
-mindset: "Curiosity over perfection."
-```
-
-<div align="center">
-
-✧ I believe the best way to learn is to build something that doesn't exist yet. ✧
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### ⟡ 02 — MY LITTLE DIGITAL UNIVERSE ⟡
+\<img src="[https://media.giphy.com/media/l0HlNQ03J5JxX6lva/giphy.gif](https://media.giphy.com/media/l0HlNQ03J5JxX6lva/giphy.gif)" width="90"/>
 
-*Some ideas escaped my imagination and became projects.*
+### ୨୧ ── a page about me ── ୨୧
 
-</div>
+\</div>
 
-<table>
-<tr>
-<td width="50%" align="center">
+> *Dear internet, I'm Ayusi!*
 
-### ✈️ SAFARLY
+A B.Tech CSE student who loves experimenting with technology, exploring creative ideas and turning random thoughts into actual projects.
 
-<img src="https://img.shields.io/badge/AI--FIRST-TRAVEL_COMPANION-9B7EBD?style=for-the-badge"/>
-
-An AI-first travel companion designed to make exploring India smarter, easier and more accessible.
-
-[Explore Safarly](https://safarly-zenz.vercel.app)
-
-</td>
-<td width="50%" align="center">
-
-### ✿ CUTSCENE
-
-<img src="https://img.shields.io/badge/CREATIVITY-PHOTO_FRAME_EDITOR-C49ACB?style=for-the-badge"/>
-
-A dreamy creative space for discovering pretty frames, editing photos and finding captions and songs.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
-### ⚡ HACKATHON BUDDY
-
-<img src="https://img.shields.io/badge/LEARN-BUILD-EXPERIMENT-8064A2?style=for-the-badge"/>
-
-A beginner-friendly companion to help confused hackathon beginners understand technologies and turn ideas into working projects.
-
-</td>
-</tr>
-</table>
+- 🎀 Currently exploring AI, ML and development.
+- 📎 Learning by building things.
+- 🧸 Collecting ideas from everywhere.
+- ✧ Interested in hackathons and creative problem-solving.
+- ☁️ Always curious about what I can create next.
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### ⟡ 03 — THE TOOLKIT ⟡
+### ✿ little things i'm building ✿
 
-*Tools I'm learning, exploring and experimenting with.*
+*my ideas, currently living outside my notebook.*
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,react,nodejs,firebase,html,css,tailwind,git,github,vscode&theme=dark&perline=7" />
+\</div>
 
-</div>
+\<table>
+\<tr>
+\<td width="50%" align="center">
 
----
+\<img src="[https://img.shields.io/badge/✈\_TRAVEL-D8E3D5?style=for-the-badge&labelColor=D8E3D5&color=D8E3D5](https://img.shields.io/badge/✈_TRAVEL-D8E3D5?style=for-the-badge\&labelColor=D8E3D5\&color=D8E3D5)"/>
 
-<div align="center">
+### SAFARLY
 
-### ⟡ 04 — TRANSMISSIONS FROM MY GITHUB ⟡
+\<img src="[https://safarly-zenz.vercel.app/favicon.ico](https://safarly-zenz.vercel.app/favicon.ico)" width="65"/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ayusi04&show_icons=true&hide_border=true&bg_color=090014&title_color=C8A2FF&icon_color=AA88FF&text_color=E6DDF5&rank_icon=github" height="165"/>
+An AI-first travel companion for discovering India and planning smarter journeys.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayusi04&layout=compact&hide_border=true&bg_color=090014&title_color=C8A2FF&text_color=E6DDF5" height="165"/>
+[˚ Explore the project ↗](https://safarly-zenz.vercel.app)
 
-<br/>
+\</td>
+\<td width="50%" align="center">
 
-<img src="https://streak-stats.demolab.com?user=Ayusi04&theme=midnight-purple&hide_border=true&background=090014&ring=C8A2FF&fire=E5B8FF&currStreakLabel=C8A2FF" width="80%"/>
+\<img src="[https://img.shields.io/badge/✿\_CREATIVITY-E8D9E8?style=for-the-badge&labelColor=E8D9E8&color=E8D9E8](https://img.shields.io/badge/✿_CREATIVITY-E8D9E8?style=for-the-badge\&labelColor=E8D9E8\&color=E8D9E8)"/>
 
-<br/>
+### CUTSCENE
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayusi04&bg_color=090014&color=C8A2FF&line=9B72CF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+A little creative playground for photo frames, captions and songs.
 
-</div>
+\</td>
+\</tr>
+\</table>
 
----
+\<div align="center">
 
-<div align="center">
+\<img src="[https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif](https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif)" width="100"/>
 
-### ⟡ 05 — MY DIGITAL FOOTPRINT ⟡
+### HACKATHON BUDDY
 
-<a href="https://github.com/Ayusi04">
-<img src="https://img.shields.io/badge/GitHub-Explore_My_World-171321?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+A learning companion for beginners who want to understand how to turn hackathon ideas into real projects.
 
-<a href="https://www.linkedin.com/in/ayusi-sharma-9564b4438/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-171321?style=for-the-badge&logo=linkedin&logoColor=9BBAFF"/>
-</a>
-
-<a href="https://instagram.com/ayusisharma04">
-<img src="https://img.shields.io/badge/Instagram-Behind_the_Scenes-171321?style=for-the-badge&logo=instagram&logoColor=E5A8FF"/>
-</a>
-
-<a href="mailto:ayusisharma04092008@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Say_Hello-171321?style=for-the-badge&logo=gmail&logoColor=FFAAAA"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Ayusi04&label=CURIOUS+VISITORS&color=8064A2&style=flat-square"/>
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-<img src="https://media.giphy.com/media/l0HlNQ03J5JxX6lva/giphy.gif" width="170"/>
+### ୨୧ ── my digital stationery ── ୨୧
 
-### ✦ THE STORY IS STILL LOADING... ✦
+*things currently scattered across my desk.*
 
-**Still learning. Still creating. Still becoming.**
+\<img src="[https://skillicons.dev/icons?i=c,cpp,python,js,ts,react,nodejs,firebase,html,css,tailwind,git,github&theme=light&perline=7](https://skillicons.dev/icons?i=c,cpp,python,js,ts,react,nodejs,firebase,html,css,tailwind,git,github\&theme=light\&perline=7)"/>
 
-<sub>Made with curiosity, caffeine and countless ideas. ♡</sub>
+`currently learning` · `experimenting` · `building`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:251044,100:090014&height=120&section=footer"/>
+\</div>
 
-</div>
+---
+
+\<div align="center">
+
+\<img src="[https://media.giphy.com/media/3o7aD2d7hy9ktXNDP2/giphy.gif](https://media.giphy.com/media/3o7aD2d7hy9ktXNDP2/giphy.gif)" width="100"/>
+
+### ✧ my little github diary ✧
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=Ayusi04&show_icons=true&hide_border=true&bg_color=F7F1E7&title_color=77705D&icon_color=A8A58B&text_color=77705D](https://github-readme-stats.vercel.app/api?username=Ayusi04\&show_icons=true\&hide_border=true\&bg_color=F7F1E7\&title_color=77705D\&icon_color=A8A58B\&text_color=77705D)"/>
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ayusi04&layout=compact&hide_border=true&bg_color=F7F1E7&title_color=77705D&text_color=77705D](https://github-readme-stats.vercel.app/api/top-langs/?username=Ayusi04\&layout=compact\&hide_border=true\&bg_color=F7F1E7\&title_color=77705D\&text_color=77705D)"/>
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Ayusi04&bg_color=F7F1E7&color=77705D&line=A8A58B&point=8D9B83&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Ayusi04\&bg_color=F7F1E7\&color=77705D\&line=A8A58B\&point=8D9B83\&area=true\&hide_border=true)" width="100%"/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### ♡ let's leave a little note ♡
+
+\<a href="[https://github.com/Ayusi04](https://github.com/Ayusi04)"> \<img src="[https://img.shields.io/badge/GitHub-visit_my_corner-EEE5D5?style=for-the-badge&logo=github&logoColor=77705D](https://img.shields.io/badge/GitHub-visit_my_corner-EEE5D5?style=for-the-badge\&logo=github\&logoColor=77705D)"/> \</a>
+
+\<a href="[https://www.linkedin.com/in/ayusi-sharma-9564b4438/](https://www.linkedin.com/in/ayusi-sharma-9564b4438/)"> \<img src="[https://img.shields.io/badge/LinkedIn-say_hello-D8E3D5?style=for-the-badge&logo=linkedin&logoColor=77705D](https://img.shields.io/badge/LinkedIn-say_hello-D8E3D5?style=for-the-badge\&logo=linkedin\&logoColor=77705D)"/> \</a>
+
+\<a href="[https://instagram.com/ayusisharma04](https://instagram.com/ayusisharma04)"> \<img src="[https://img.shields.io/badge/Instagram-find_me_here-E8D9E8?style=for-the-badge&logo=instagram&logoColor=77705D](https://img.shields.io/badge/Instagram-find_me_here-E8D9E8?style=for-the-badge\&logo=instagram\&logoColor=77705D)"/> \</a>
+
+\<a href="mailto\:ayusisharma04092008\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-drop_a_note-EADFCB?style=for-the-badge&logo=gmail&logoColor=77705D](https://img.shields.io/badge/Email-drop_a_note-EADFCB?style=for-the-badge\&logo=gmail\&logoColor=77705D)"/> \</a>
+
+\<br/>\<br/>
+
+\<img src="[https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif](https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif)" width="110"/>
+
+**somewhere between who I am and who I'm becoming.**
+
+`made with curiosity & a little bit of magic ✿`
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EEE5D5,50\:D8CBB8,100\:EEE5D5&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:EEE5D5,50\:D8CBB8,100\:EEE5D5\&height=120\&section=footer)"/>
+
+\</div>
