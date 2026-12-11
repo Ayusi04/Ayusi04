@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 220" width="620" height="220" role="img" aria-label="Retro game dialogue box: Ayusi Sharma — Computer Science undergraduate, curious mind and creative builder, interested in AI/ML, software development and UI/UX, learning by building real-world projects.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 220" width="620" height="220" role="img" aria-label="Retro game dialogue box: Ayusi Sharma, Computer Science undergraduate interested in software development, AI/ML, UI/UX, and creative problem-solving.">
   <defs>
     <linearGradient id="boxBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0f0921"/>
@@ -34,26 +34,26 @@
   <text x="55" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#f5f3ff">BYTE // PLAYER PROFILE</text>
 
   <!-- Dialogue Lines -->
-  <text x="32" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#fde047">&gt; PLAYER: Ayusi Sharma</text>
+  <text x="32" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#fde047">&gt; PLAYER: Ayusi Sharma</text>
 
-  <text x="32" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#e2e8f0">
+  <text x="32" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#e2e8f0">
     <tspan fill="#c4b5fd" font-weight="700">CLASS:</tspan> Computer Science Undergraduate
   </text>
 
-  <text x="32" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#e2e8f0">
-    <tspan fill="#c4b5fd" font-weight="700">TRAIT:</tspan> Curious mind &amp; creative builder
+  <text x="32" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#e2e8f0">
+    <tspan fill="#c4b5fd" font-weight="700">FOCUS:</tspan> Software Dev, AI/ML &amp; UI/UX
   </text>
 
-  <text x="32" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#e2e8f0">
-    <tspan fill="#c4b5fd" font-weight="700">QUEST:</tspan> AI/ML, Software Development &amp; UI/UX
+  <text x="32" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#e2e8f0">
+    <tspan fill="#c4b5fd" font-weight="700">MINDSET:</tspan> Curious &amp; creative problem solver
   </text>
 
-  <text x="32" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#a5f3fc">
-    "Learning by building real-world projects."
+  <text x="32" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#a5f3fc">
+    "Transforming unusual ideas into meaningful digital experiences."
   </text>
 
-  <!-- Bottom HUD Hint & Animated Next Prompt -->
-  <text x="32" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8" letter-spacing="1">STATUS: ONLINE  •  MODE: EXPERIMENTING</text>
+  <!-- Bottom HUD Hint -->
+  <text x="32" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#94a3b8" letter-spacing="1">STATUS: ONLINE  •  EXPERIMENTING &amp; BUILDING</text>
 
   <g class="arrow-prompt">
     <rect x="572" y="182" width="14" height="3" fill="#f472b6"/>
