@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 220" width="620" height="220" role="img" aria-label="Retro game dialogue box: Ayusi Sharma — Computer Science undergraduate, curious mind and creative builder, interested in AI/ML, software development and UI/UX, learning by building real-world projects.">
+  <defs>
+    <linearGradient id="boxBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0921"/>
+      <stop offset="100%" stop-color="#191036"/>
+    </linearGradient>
+    <style>
+      @keyframes bounceArrow {
+        0%, 100% { transform: translateY(0px); opacity: 1; }
+        50% { transform: translateY(4px); opacity: 0.45; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
+      }
+      .arrow-prompt { animation: bounceArrow 1s ease-in-out infinite; }
+      .live-dot { animation: pulseDot 1.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Pixel RPG Frame -->
+  <rect x="4" y="14" width="612" height="200" rx="8" fill="url(#boxBg)" stroke="#c4b5fd" stroke-width="3"/>
+  <rect x="11" y="21" width="598" height="186" rx="4" fill="none" stroke="#6d28d9" stroke-width="2"/>
+
+  <!-- Corner Pixel Rivets -->
+  <rect x="16" y="26" width="6" height="6" fill="#a78bfa"/>
+  <rect x="598" y="26" width="6" height="6" fill="#a78bfa"/>
+  <rect x="16" y="196" width="6" height="6" fill="#a78bfa"/>
+  <rect x="598" y="196" width="6" height="6" fill="#a78bfa"/>
+
+  <!-- Speaker Nameplate -->
+  <rect x="28" y="4" width="228" height="24" rx="4" fill="#2e1065" stroke="#c4b5fd" stroke-width="2"/>
+  <circle class="live-dot" cx="43" cy="16" r="4" fill="#67e8f9"/>
+  <text x="55" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#f5f3ff">BYTE // PLAYER PROFILE</text>
+
+  <!-- Dialogue Lines -->
+  <text x="32" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#fde047">&gt; PLAYER: Ayusi Sharma</text>
+
+  <text x="32" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#e2e8f0">
+    <tspan fill="#c4b5fd" font-weight="700">CLASS:</tspan> Computer Science Undergraduate
+  </text>
+
+  <text x="32" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#e2e8f0">
+    <tspan fill="#c4b5fd" font-weight="700">TRAIT:</tspan> Curious mind &amp; creative builder
+  </text>
+
+  <text x="32" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#e2e8f0">
+    <tspan fill="#c4b5fd" font-weight="700">QUEST:</tspan> AI/ML, Software Development &amp; UI/UX
+  </text>
+
+  <text x="32" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#a5f3fc">
+    "Learning by building real-world projects."
+  </text>
+
+  <!-- Bottom HUD Hint & Animated Next Prompt -->
+  <text x="32" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8" letter-spacing="1">STATUS: ONLINE  •  MODE: EXPERIMENTING</text>
+
+  <g class="arrow-prompt">
+    <rect x="572" y="182" width="14" height="3" fill="#f472b6"/>
+    <rect x="574" y="185" width="10" height="3" fill="#f472b6"/>
+    <rect x="576" y="188" width="6" height="3" fill="#f472b6"/>
+    <rect x="578" y="191" width="2" height="3" fill="#f472b6"/>
+  </g>
+</svg>

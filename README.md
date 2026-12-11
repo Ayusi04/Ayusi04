@@ -1,15 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=AYUSI%20SHARMA&fontSize=55&fontColor=ffffff&stroke=ffffff&strokeWidth=1&animation=fadeIn&desc=Building%20ideas%20into%20experiences.&descAlignY=70&color=0:090909,50:252525,100:090909" width="100%"/>
+<img src="./assets/header.svg" alt="AYUSI.EXE — Interactive Pixel Universe Animated Header" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=600&lines=Computer+Science+Undergraduate;Curious+Mind.+Creative+Builder.;Learning+%E2%80%A2+Experimenting+%E2%80%A2+Creating;Turning+random+ideas+into+real+projects." />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=14&duration=3200&pause=1000&color=C4B5FD&center=true&vCenter=true&width=680&lines=Welcome+to+my+little+corner+of+the+internet." alt="Welcome to my little corner of the internet." />
 
-<br/><br/>
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ayusi04)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayusi-sharma-9564b4438/)
+<img src="https://komarev.com/ghpvc/?username=Ayusi04&label=PROFILE+VISITORS&color=9b72cf&style=for-the-badge" alt="Profile Visitors Counter for Ayusi04" />
 
 </div>
 
@@ -17,84 +16,113 @@
 
 <div align="center">
 
-### 01 / THE PERSON BEHIND THE SCREEN
-
-</div>
-
-```yaml
-name       : Ayusi Sharma
-role       : Computer Science Undergraduate
-mindset    : Curious | Experimental | Creative
-currently  : Learning, building & exploring
-interests  : Software Development, AI/ML, UI/UX
-philosophy : Learn by building. Grow by experimenting.
-```
-
-I enjoy exploring the intersection of technology, creativity, and real-world problems.
-
-Not here to just write code — I'm here to understand how things work, experiment with unusual ideas, and turn them into something meaningful.
-
----
-
-<div align="center">
-
-### 02 / CURRENTLY EXPLORING
-
-</div>
-
-| FIELD | STATUS |
-|:---|:---|
-| 💻 C Programming | Building strong fundamentals |
-| 🐍 Python | Learning & experimenting |
-| 🌐 Web Development | Building real-world projects |
-| 🤖 Artificial Intelligence | Exploring AI-powered applications |
-| 🎨 UI/UX Design | Creating engaging digital experiences |
-| 🧩 Problem Solving | One challenge at a time |
-
----
-
-<div align="center">
-
-### 03 / THE PROJECT ARCHIVE
-
-*Ideas that escaped the notebook.*
+### 👾 `01 // CHARACTER DIALOGUE — MEET BYTE & AYUSI`
 
 </div>
 
 <table>
 <tr>
-<td width="50%">
+<td width="28%" align="center" valign="middle">
+  <img src="./assets/byte-wave.gif" alt="BYTE, a cute lavender pixel-art alien mascot with oversized eyes and a glowing star antenna waving hello" width="150" />
+  <br/>
+  <sub><b>BYTE</b> • <i>Pixel Guide</i></sub>
+</td>
+<td width="72%" valign="middle">
+  <img src="./assets/dialogue-box.svg" alt="Retro RPG dialogue box: Ayusi Sharma, Computer Science undergraduate, curious mind and creative builder, interested in AI/ML, software development and UI/UX, learning by building real-world projects." width="100%" />
+</td>
+</tr>
+</table>
 
-### ◈ Ethospace
-**Discover the emotion of a place.**
+---
 
-An exploration-focused platform designed to help people discover places through their atmosphere, interests, and surroundings.
+<div align="center">
+
+### ✨ `02 // CURRENTLY EXPLORING — QUEST LOG`
+
+<table>
+<tr>
+<td width="16%" align="center" valign="middle">
+  <img src="./assets/byte-thinking.gif" alt="BYTE thinking with a floating pixel thought bubble and glowing lightbulb" width="105" />
+</td>
+<td width="84%" valign="middle">
+  <b>Active Skill Quests &amp; Learning Tracks</b><br/>
+  <sub>Tracking everyday experiments across systems programming, AI, and dreamy interactive interfaces.</sub>
+</td>
+</tr>
+</table>
+
+<img src="./assets/exploring-cards.svg" alt="Animated game-style status cards for C Programming, Python, Web Development, Artificial Intelligence, UI/UX Design, and Problem Solving" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🪐 `03 // PROJECT UNIVERSE — COLLECTIBLE ARCHIVE`
+
+<img src="./assets/byte-celebrate.gif" alt="BYTE celebrating with pixel stars and confetti" width="110" />
+
+<br/>
+
+<sub><i>Collectible digital cartridges from ideas that escaped the notebook.</i></sub>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### ◈ `CARTRIDGE 01` — **ETHOSPACE**
+*Discover the emotion of a place.*
+
+A vibe-driven exploration platform crafted to help people discover cafés, peaceful corners, and hidden spaces by mood and atmosphere.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1033?style=flat-square&logo=typescript&logoColor=c4b5fd)
+![UI/UX](https://img.shields.io/badge/UI%2FUX-1a1033?style=flat-square&logo=figma&logoColor=f472b6)
+
+🔗 **[Open Repository → `Ayusi04/ethospace`](https://github.com/Ayusi04/ethospace)**
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ◈ Safarly
-**Travel beyond the itinerary.**
+#### ◈ `CARTRIDGE 02` — **SAFARLY**
+*An AI-first travel companion.*
 
-An AI-first travel companion focused on making travel planning more accessible, personalized, and convenient.
+A personalized, AI-first travel companion designed to make planning meaningful journeys effortless, intuitive, and memorable.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1033?style=flat-square&logo=typescript&logoColor=c4b5fd)
+![AI/ML](https://img.shields.io/badge/AI--First-1a1033?style=flat-square&logo=openai&logoColor=67e8f9)
+
+🔗 **[Open Repository → `Ayusi04/Safarly`](https://github.com/Ayusi04/Safarly)**
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ◈ Cutscene
-**Every picture deserves a frame.**
+#### ◈ `CARTRIDGE 03` — **CUTSCENE**
+*A creative photo-frame editing experience.*
 
-A creative photo-frame editor inspired by digital aesthetics, visual storytelling, and social media culture.
+A visual storytelling and photo-frame studio inspired by retro digital aesthetics, cinema frames, and social media culture.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1033?style=flat-square&logo=typescript&logoColor=c4b5fd)
+![Design](https://img.shields.io/badge/Creative_Tools-1a1033?style=flat-square&logo=css3&logoColor=a78bfa)
+
+🔗 **[Open Repository → `Ayusi04/cutscene`](https://github.com/Ayusi04/cutscene)**
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ◈ Hackathon Buddy
-**From confusion to creation.**
+#### ◈ `CARTRIDGE 04` — **HACKATHON BUDDY**
+*A beginner-friendly hackathon learning companion.*
 
-A beginner-friendly concept designed to help aspiring builders understand and navigate the world of hackathons.
+An approachable guide with tutorials, developer tools, and event discovery built to help aspiring builders go from confusion to creation.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1033?style=flat-square&logo=typescript&logoColor=c4b5fd)
+![Web](https://img.shields.io/badge/Web_Platform-1a1033?style=flat-square&logo=react&logoColor=67e8f9)
+
+🔗 **[Open Repository → `Ayusi04/hackathon-buddy`](https://github.com/Ayusi04/hackathon-buddy)**
 
 </td>
 </tr>
@@ -104,42 +132,70 @@ A beginner-friendly concept designed to help aspiring builders understand and na
 
 <div align="center">
 
-### 04 / TOOLS IN MY WORKSPACE
+### 🎒 `04 // TECH INVENTORY — EQUIPPED GEAR`
 
 </div>
 
-**LANGUAGES**
+<table>
+<tr>
+<td width="30%" align="center" valign="middle">
+  <img src="./assets/byte-computer.gif" alt="BYTE sitting at a retro pixel computer typing code" width="175" />
+  <br/>
+  <sub><b>BYTE // WORKSTATION</b></sub>
+</td>
+<td width="70%" valign="middle">
 
-![C](https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=A8C7FA)
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6)
+**`SLOT 01 // LANGUAGES`**<br/>
+![C](https://img.shields.io/badge/C-110b24?style=for-the-badge&logo=c&logoColor=c4b5fd)
+![Python](https://img.shields.io/badge/Python-110b24?style=for-the-badge&logo=python&logoColor=fde047)
+![JavaScript](https://img.shields.io/badge/JavaScript-110b24?style=for-the-badge&logo=javascript&logoColor=fde047)
+![TypeScript](https://img.shields.io/badge/TypeScript-110b24?style=for-the-badge&logo=typescript&logoColor=67e8f9)
 
-**DEVELOPMENT & DESIGN**
+<br/>
 
-![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-111111?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![Firebase](https://img.shields.io/badge/Firebase-111111?style=flat-square&logo=firebase&logoColor=FFCA28)
-![Supabase](https://img.shields.io/badge/Supabase-111111?style=flat-square&logo=supabase&logoColor=3ECF8E)
-![Figma](https://img.shields.io/badge/Figma-111111?style=flat-square&logo=figma&logoColor=F24E1E)
+**`SLOT 02 // FRAMEWORKS & BACKEND`**<br/>
+![React](https://img.shields.io/badge/React-110b24?style=for-the-badge&logo=react&logoColor=67e8f9)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-110b24?style=for-the-badge&logo=tailwindcss&logoColor=67e8f9)
+![Firebase](https://img.shields.io/badge/Firebase-110b24?style=for-the-badge&logo=firebase&logoColor=fde047)
+![Supabase](https://img.shields.io/badge/Supabase-110b24?style=for-the-badge&logo=supabase&logoColor=a78bfa)
 
-**TOOLS**
+<br/>
 
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-111111?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
+**`SLOT 03 // TOOLS & DESIGN`**<br/>
+![Git](https://img.shields.io/badge/Git-110b24?style=for-the-badge&logo=git&logoColor=f472b6)
+![GitHub](https://img.shields.io/badge/GitHub-110b24?style=for-the-badge&logo=github&logoColor=f5f3ff)
+![Figma](https://img.shields.io/badge/Figma-110b24?style=for-the-badge&logo=figma&logoColor=f472b6)
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-### 05 / GITHUB ACTIVITY
+### 📡 `05 // GITHUB ACTIVITY — SYSTEM TELEMETRY`
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ayusi04&show_icons=true&theme=transparent&hide_border=true&title_color=C4B5FD&icon_color=C4B5FD&text_color=AAAAAA" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayusi04&layout=compact&theme=transparent&hide_border=true&title_color=C4B5FD&text_color=AAAAAA" />
-
-<img width="95%" src="https://streak-stats.demolab.com?user=Ayusi04&theme=transparent&hide_border=true&ring=C4B5FD&fire=C4B5FD&currStreakLabel=C4B5FD" />
+<table>
+<tr>
+<td width="54%" align="center" valign="middle">
+  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=Ayusi04&show_icons=true&bg_color=0d0a1a&title_color=c4b5fd&icon_color=a78bfa&text_color=e2e8f0&border_color=6d28d9" alt="GitHub Contribution Statistics for Ayusi04" width="100%" />
+</td>
+<td width="46%" align="center" valign="middle">
+  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=Ayusi04&layout=compact&bg_color=0d0a1a&title_color=c4b5fd&text_color=e2e8f0&border_color=6d28d9" alt="Most Used Languages for Ayusi04" width="100%" />
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="middle">
+  <img src="https://streak-stats.demolab.com?user=Ayusi04&background=0d0a1a&border=6d28d9&ring=c4b5fd&fire=f472b6&currStreakLabel=c4b5fd&sideLabels=e2e8f0&dates=94a3b8&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Contribution Streak for Ayusi04" width="75%" />
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="middle">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ayusi04&theme=aura_dark" alt="GitHub Profile Activity Summary for Ayusi04" width="95%" />
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -147,22 +203,24 @@ A beginner-friendly concept designed to help aspiring builders understand and na
 
 <div align="center">
 
-### 06 / FIND ME IN OTHER CORNERS OF THE INTERNET
+### 💌 `06 // CONNECT WITH ME — SAVE POINTS`
 
 <a href="https://github.com/Ayusi04">
-<img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-111111?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/GitHub-Ayusi04-1a1033?style=for-the-badge&logo=github&logoColor=c4b5fd" alt="Connect with Ayusi04 on GitHub" />
 </a>
-
 <a href="https://www.linkedin.com/in/ayusi-sharma-9564b4438/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-111111?style=for-the-badge&logo=linkedin"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Ayusi_Sharma-1a1033?style=for-the-badge&logo=linkedin&logoColor=67e8f9" alt="Connect with Ayusi Sharma on LinkedIn" />
+</a>
+<a href="https://www.instagram.com/ayusisharma04/">
+  <img src="https://img.shields.io/badge/Instagram-@ayusisharma04-1a1033?style=for-the-badge&logo=instagram&logoColor=f472b6" alt="Connect with Ayusi Sharma on Instagram" />
 </a>
 
 <br/><br/>
 
-*“The best ideas usually begin with a question nobody bothered to ask.”*
+<img src="./assets/byte-sleep.gif" alt="BYTE sleeping peacefully beside a tiny glowing retro computer with floating Zzz pixels" width="210" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,100:252525&height=100&section=footer"/>
+<img src="./assets/footer.svg" alt="Thanks for visiting my little universe." width="100%" />
 
 </div>
