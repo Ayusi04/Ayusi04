@@ -1,127 +1,136 @@
-\<!-- =============== ANIMATED HEADER =============== -->
+<!-- ========== HEADER ========== -->
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=200&color=0:09090b,50:312e81,100:09090b&text=AYUSI%20SHARMA&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Curious%20Mind%20%7C%20Creative%20Builder&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=200\&color=0:09090b,50:312e81,100:09090b\&text=AYUSI%20SHARMA\&fontColor=ffffff\&fontSize=48\&fontAlignY=38\&desc=Curious%20Mind%20%7C%20Creative%20Builder\&descAlignY=58\&animation=fadeIn)" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:09090b&height=200&section=header&text=AYUSI%20SHARMA&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Curious%20Mind%20%7C%20Creative%20Builder&descAlignY=60" width="100%"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%8B;B.Tech+CSE+Student;Exploring+AI%2C+ML+%26+Software+Development;Learning+by+Building+Things;Turning+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=19\&duration=3000\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+World!+%F0%9F%91%8B;B.Tech+CSE+Student;Exploring+AI%2C+ML+%26+Software+Development;Learning+by+Building+Things;Turning+Ideas+Into+Reality)." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student;Exploring+Artificial+Intelligence;Building+Ideas+Into+Reality;Learning+Something+New+Every+Day" alt="Typing SVG"/>
 
-\</div>
+</div>
 
 ---
 
-\<!-- =============== ABOUT ME =============== -->
+<!-- ========== ABOUT ========== -->
 
 ## ✦ About Me
 
 ```yaml
 name: Ayusi Sharma
-education: B.Tech in Computer Science & Engineering
-currently: Exploring the world of technology
+education: B.Tech Computer Science & Engineering
 interests:
   - Artificial Intelligence & Machine Learning
   - Software Development
   - Creative Problem Solving
-  - Building Meaningful Projects
-mindset: Learn → Experiment → Build → Improve
+  - Building Innovative Projects
+philosophy: Learn | Experiment | Build | Repeat
 ```
 
-I enjoy exploring new technologies, experimenting with ideas, and turning curiosity into projects. Currently learning, building, and discovering my place in the world of computer science.
+I am a curious computer science student exploring technology, experimenting with ideas, and learning through building real-world projects.
 
 ---
 
-\<!-- =============== TECH STACK =============== -->
+<!-- ========== SKILLS ========== -->
 
-## ⌘ Tech Universe
+## ⌘ Tech Stack
 
-\<div align="center">
+<div align="center">
 
-### Languages
+**Programming Languages**
 
-\<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,js,ts&theme=dark](https://skillicons.dev/icons?i=c,cpp,python,java,js,ts\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts&theme=dark" alt="Programming Languages"/>
 
-### Development
+**Frontend Development**
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,tailwind&theme=dark](https://skillicons.dev/icons?i=html,css,react,nodejs,tailwind\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark" alt="Frontend Technologies"/>
 
-### Tools & Platforms
+**Backend & Database**
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,firebase,supabase,vercel&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,firebase,supabase,vercel\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=nodejs,firebase,supabase&theme=dark" alt="Backend Technologies"/>
 
-\</div>
+**Tools**
 
----
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Developer Tools"/>
 
-\<!-- =============== PROJECTS =============== -->
-
-## ◈ Things I've Built
-
-\<div align="center">
-
-\<a href="[https://github.com/Ayusi04/Safarly](https://github.com/Ayusi04/Safarly)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Ayusi04&repo=Safarly&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=Ayusi04\&repo=Safarly\&theme=midnight-purple\&hide_border=true)" />
-\</a>
-
-\</div>
-
-**More experiments, ideas, and projects are continuously in progress.**
+</div>
 
 ---
 
-\<!-- =============== GITHUB STATS =============== -->
+<!-- ========== PROJECTS ========== -->
 
-## ⌁ GitHub Analytics
+## ◈ Featured Project
 
-\<div align="center">
+<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Ayusi04&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Ayusi04\&show_icons=true\&theme=midnight-purple\&hide_border=true\&rank_icon=github\&include_all_commits=true)" />
+<a href="https://github.com/Ayusi04/Safarly">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayusi04&repo=Safarly&theme=midnight-purple&hide_border=true" alt="Safarly Project"/>
+</a>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ayusi04&layout=compact&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ayusi04\&layout=compact\&theme=midnight-purple\&hide_border=true)" />
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=Ayusi04&theme=midnight-purple&hide_border=true](https://streak-stats.demolab.com?user=Ayusi04\&theme=midnight-purple\&hide_border=true)" />
-
-\</div>
+</div>
 
 ---
 
-\<!-- =============== ACTIVITY =============== -->
+<!-- ========== STATS ========== -->
 
-## ⟳ Contribution Activity
+## ⌁ GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Ayusi04&theme=react-dark&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Ayusi04\&theme=react-dark\&hide_border=true\&area=true)" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayusi04&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
-\</div>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayusi04&layout=compact&theme=midnight-purple&hide_border=true" alt="Top Languages"/>
 
----
+<br/>
 
-\<!-- =============== CONNECT =============== -->
+<img width="70%" src="https://streak-stats.demolab.com?user=Ayusi04&theme=midnight-purple&hide_border=true" alt="GitHub Streak"/>
 
-## ◎ Find Me Around the Internet
-
-\<div align="center">
-
-\<a href="[https://www.linkedin.com/in/ayusi-sharma-9564b4438/](https://www.linkedin.com/in/ayusi-sharma-9564b4438/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
-
-\<a href="[https://www.instagram.com/ayusisharma04/](https://www.instagram.com/ayusisharma04/)"> \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a>
-
-\<a href="mailto\:ayusisharma04092008\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
-
-\</div>
+</div>
 
 ---
 
-\<!-- =============== PROFILE COUNTER =============== -->
+<!-- ========== ACTIVITY ========== -->
 
-\<div align="center">
+## ⟳ Contribution Graph
 
-\<img src="[https://komarev.com/ghpvc/?username=Ayusi04&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Ayusi04\&style=for-the-badge\&color=7c3aed\&label=PROFILE+VIEWS)" />
+<div align="center">
 
-\<br/>\<br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayusi04&theme=react-dark&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
 
-### ✧ Building quietly. Learning constantly. Dreaming boldly.
+</div>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:09090b&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:09090b,50:312e81,100:09090b\&height=110\&section=footer)" />
+---
 
-\</div>
+<!-- ========== CONNECT ========== -->
+
+## ◎ Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/ayusi-sharma-9564b4438/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+
+<a href="https://www.instagram.com/ayusisharma04/">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram" alt="Instagram"/>
+</a>
+
+<a href="mailto:ayusisharma04092008@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
+</a>
+
+</div>
+
+---
+
+<!-- ========== FOOTER ========== -->
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Ayusi04&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile Views"/>
+
+<br/><br/>
+
+**Building quietly. Learning constantly. Dreaming boldly.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:09090b&height=100&section=footer" width="100%"/>
+
+</div>
