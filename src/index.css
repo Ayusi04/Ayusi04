@@ -35,6 +35,6 @@
   image-rendering: auto;
 }
 
-.markdown-body img[src*=".gif"] {
+.markdown-body img[src*="byte-"] {
   image-rendering: pixelated;
 }
