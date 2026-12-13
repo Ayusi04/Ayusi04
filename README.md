@@ -12,19 +12,27 @@
 
 <img src="./assets/particles-marquee.gif" width="100%" alt="Animated digital particles and marquee banner"/>
 
+</div>
+
 <br/>
 
-<p>
-  <strong>Ayusi Sharma</strong> · B.Tech Computer Science &amp; Engineering Student · Builder of Curious Experiments
-</p>
-
-<p>
-  Entering a personal digital lab where software engineering, AI/ML curiosity, and experimental interfaces collide.
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=Ayusi04&style=flat-square&color=4c1d95&label=SIGNALS+RECEIVED" alt="Profile Views"/>
-
-</div>
+<table>
+<tr>
+<td width="22%" align="center" valign="middle">
+  <img src="./assets/lumi-wave.gif" width="150" alt="LUMI-04 waving hello"/>
+</td>
+<td width="78%" valign="middle">
+  <p>
+    <code>LUMI-04 // LAB COMPANION</code>
+  </p>
+  <p>
+    <strong>Welcome to Ayusi Sharma's digital universe.</strong><br/>
+    I'm <strong>LUMI-04</strong>, your guide through this space — where software engineering, AI/ML curiosity, and experimental interfaces come together.
+  </p>
+  <img src="https://komarev.com/ghpvc/?username=Ayusi04&style=flat-square&color=4c1d95&label=SIGNALS+RECEIVED" alt="Profile Views"/>
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -39,8 +47,21 @@
 <h2 align="center">01 // DIGITAL IDENTITY</h2>
 
 <div align="center">
-  <sub>WHO IS BEHIND THE TERMINAL</sub>
+  <sub>WHO IS BEHIND THE TERMINAL — INTRODUCED BY LUMI-04</sub>
 </div>
+
+<br/>
+
+<table>
+<tr>
+<td width="28%" align="center" valign="middle">
+  <img src="./assets/lumi-talk.gif" width="210" alt="LUMI-04 talking and introducing Ayusi Sharma"/>
+</td>
+<td width="72%" align="center" valign="middle">
+  <img src="./assets/lumi-speech.svg" width="100%" alt="LUMI-04 speech bubble: Hey! Meet Ayusi Sharma — a B.Tech CSE student who loves experimenting with technology and creative ideas, exploring AI/ML and software development across this GitHub collection of projects, experiments, and discoveries."/>
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -93,6 +114,22 @@
 
 <br/>
 
+<table>
+<tr>
+<td width="20%" align="center" valign="middle">
+  <img src="./assets/lumi-thinking.gif" width="135" alt="LUMI-04 thinking about active explorations"/>
+</td>
+<td width="80%" valign="middle">
+  <code>STATUS // QUESTIONING &amp; PROTOTYPING</code>
+  <p>
+    Right now, <strong>LUMI-04</strong> and I are mapping out six core frontiers — connecting intelligent systems, full-stack architecture, data layers, and thoughtful interface design.
+  </p>
+</td>
+</tr>
+</table>
+
+<br/>
+
 <div align="center">
 
 <img src="./assets/explorations-grid.svg" width="100%" alt="Current Explorations: AI & Machine Learning, Frontend Development, Backend Development, Databases, UI/UX Design, Software Products"/>
@@ -114,6 +151,22 @@
 <div align="center">
   <sub>SELECTED EXPERIMENTS &amp; DEPLOYED PROTOTYPES FROM GITHUB.COM/AYUSI04</sub>
 </div>
+
+<br/>
+
+<table>
+<tr>
+<td width="20%" align="center" valign="middle">
+  <img src="./assets/lumi-idle.gif" width="135" alt="LUMI-04 on standby watching over The Building Lab"/>
+</td>
+<td width="80%" valign="middle">
+  <code>LAB_WATCH // STANDBY</code>
+  <p>
+    Every project below started as a curiosity-driven experiment — built to learn, test an idea in the wild, and turn concepts into working software.
+  </p>
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -377,6 +430,22 @@
 
 <br/>
 
+<table>
+<tr>
+<td width="20%" align="center" valign="middle">
+  <img src="./assets/lumi-celebrate.gif" width="135" alt="LUMI-04 celebrating new connections and discoveries"/>
+</td>
+<td width="80%" valign="middle">
+  <code>TRANSMISSION // OPEN</code>
+  <p>
+    Thanks for exploring the lab with <strong>LUMI-04</strong>! Always happy to connect over creative technology, AI/ML experiments, or building something new together.
+  </p>
+</td>
+</tr>
+</table>
+
+<br/>
+
 <div align="center">
 
 <table>
@@ -426,6 +495,6 @@
 
 <br/><br/>
 
-<sub>Designed with curiosity, electric blue, and violet &nbsp;·&nbsp; See you in the next commit.</sub>
+<sub>Designed with curiosity, electric blue, and violet &nbsp;·&nbsp; LUMI-04 &amp; Ayusi Sharma &nbsp;·&nbsp; See you in the next commit.</sub>
 
 </div>

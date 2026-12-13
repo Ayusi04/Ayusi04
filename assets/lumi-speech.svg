@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240" role="img" aria-label="LUMI-04 Speech Bubble: Hi! I'm LUMI-04, introducing Ayusi Sharma — B.Tech CSE student exploring AI/ML, software development, and creative tech experiments.">
+  <defs>
+    <linearGradient id="bubbleBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070914"/>
+      <stop offset="100%" stop-color="#0e1228"/>
+    </linearGradient>
+    <linearGradient id="bubbleBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <style>
+      @keyframes pulseLive {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes wavePulse {
+        0%, 100% { transform: scaleY(0.5); }
+        50% { transform: scaleY(1); }
+      }
+      .live-dot { animation: pulseLive 1.6s ease-in-out infinite; }
+      .cursor { animation: cursorBlink 1s steps(1) infinite; }
+      .wb1 { animation: wavePulse 0.9s ease-in-out infinite; transform-origin: center; }
+      .wb2 { animation: wavePulse 0.9s ease-in-out infinite 0.2s; transform-origin: center; }
+      .wb3 { animation: wavePulse 0.9s ease-in-out infinite 0.4s; transform-origin: center; }
+    </style>
+  </defs>
+
+  <!-- Speech Bubble Body with Left-Pointing Tail -->
+  <path d="M 38 14 L 622 14 Q 634 14 634 26 L 634 214 Q 634 226 622 226 L 38 226 Q 26 226 26 214 L 26 132 L 6 116 L 26 100 L 26 26 Q 26 14 38 14 Z"
+        fill="url(#bubbleBg)" stroke="url(#bubbleBorder)" stroke-width="2"/>
+
+  <!-- Top Header Strip -->
+  <circle cx="48" cy="36" r="4" fill="#22d3ee" class="live-dot"/>
+  <text x="60" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#22d3ee">LUMI-04  //  LAB COMPANION BRIEFING</text>
+
+  <!-- Mini animated voice indicator on top right -->
+  <g transform="translate(592, 36)">
+    <rect x="0" y="-7" width="3" height="14" rx="1.5" fill="#22d3ee" class="wb1"/>
+    <rect x="6" y="-9" width="3" height="18" rx="1.5" fill="#60a5fa" class="wb2"/>
+    <rect x="12" y="-6" width="3" height="12" rx="1.5" fill="#a78bfa" class="wb3"/>
+  </g>
+
+  <line x1="44" y1="52" x2="616" y2="52" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Readable Speech Copy -->
+  <text x="46" y="80" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#ffffff">
+    "Hey! Meet <tspan fill="#22d3ee">Ayusi Sharma</tspan> — a B.Tech CSE student
+  </text>
+  <text x="46" y="106" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="15.5" fill="#e2e8f0">
+    who loves experimenting with technology &amp; creative ideas.
+  </text>
+
+  <text x="46" y="140" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="15" fill="#cbd5e1">
+    She is exploring <tspan fill="#60a5fa" font-weight="700">AI / ML</tspan> and <tspan fill="#a78bfa" font-weight="700">software development</tspan> —
+  </text>
+  <text x="46" y="166" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="15" fill="#cbd5e1">
+    and this GitHub is her collection of <tspan fill="#ffffff" font-weight="600">projects, experiments,</tspan>
+  </text>
+  <text x="46" y="192" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="15" fill="#cbd5e1">
+    <tspan fill="#ffffff" font-weight="600">and discoveries</tspan>."
+  </text>
+
+  <rect x="176" y="180" width="8" height="14" rx="1" fill="#22d3ee" class="cursor"/>
+
+  <!-- Bottom HUD Signpost -->
+  <text x="614" y="212" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#64748b">NODE // @AYUSI04</text>
+</svg>
