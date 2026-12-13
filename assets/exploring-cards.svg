@@ -1,41 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Currently Exploring status cards: C Programming, Python, Full Stack Development, Artificial Intelligence, Machine Learning, and UI/UX Design">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Currently Exploring status cards">
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#110b24"/>
-      <stop offset="100%" stop-color="#1b1138"/>
+      <stop offset="0%" stop-color="#130e26"/>
+      <stop offset="100%" stop-color="#1c133d"/>
     </linearGradient>
     <linearGradient id="barLav" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#7c3aed"/>
-      <stop offset="60%" stop-color="#c4b5fd"/>
-      <stop offset="100%" stop-color="#67e8f9"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
     <linearGradient id="barPink" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#9333ea"/>
-      <stop offset="60%" stop-color="#f472b6"/>
+      <stop offset="50%" stop-color="#f472b6"/>
       <stop offset="100%" stop-color="#fde047"/>
     </linearGradient>
     <style>
       @keyframes pulseBorder {
-        0%, 100% { stroke-opacity: 0.55; }
-        50% { stroke-opacity: 1; }
+        0%, 100% { stroke-opacity: 0.5; filter: drop-shadow(0 0 2px rgba(124,58,237,0.3)); }
+        50% { stroke-opacity: 1; filter: drop-shadow(0 0 8px rgba(124,58,237,0.8)); }
       }
       @keyframes blinkLed {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.25; }
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.3; transform: scale(0.85); }
       }
       @keyframes xpShimmer {
-        0% { opacity: 0.78; }
+        0% { opacity: 0.75; }
         50% { opacity: 1; }
-        100% { opacity: 0.78; }
+        100% { opacity: 0.75; }
       }
       @keyframes floatIcon {
         0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-2.5px); }
+        50% { transform: translateY(-3px); }
       }
-      .card-border { animation: pulseBorder 3s ease-in-out infinite; }
-      .led { animation: blinkLed 1.5s ease-in-out infinite; }
-      .xp-fill { animation: xpShimmer 2.4s ease-in-out infinite; }
-      .icon-bob { animation: floatIcon 2.6s ease-in-out infinite; }
+      .card-border { animation: pulseBorder 3.5s ease-in-out infinite; }
+      .led { animation: blinkLed 1.6s ease-in-out infinite; }
+      .xp-fill { animation: xpShimmer 2.2s ease-in-out infinite; }
+      .icon-bob { animation: floatIcon 2.8s ease-in-out infinite; }
     </style>
   </defs>
 
@@ -44,105 +44,105 @@
     <rect width="280" height="122" rx="10" fill="url(#cardBg)" stroke="#7c3aed" stroke-width="2" class="card-border"/>
     <rect x="14" y="14" width="32" height="32" rx="6" fill="#2e1065" stroke="#a78bfa" stroke-width="1.5"/>
     <g class="icon-bob">
-      <rect x="21" y="23" width="4" height="4" fill="#67e8f9"/>
-      <rect x="25" y="27" width="4" height="4" fill="#67e8f9"/>
-      <rect x="21" y="31" width="4" height="4" fill="#67e8f9"/>
-      <rect x="30" y="32" width="9" height="3" fill="#c4b5fd"/>
+      <rect x="21" y="23" width="4" height="4" fill="#38bdf8"/>
+      <rect x="25" y="27" width="4" height="4" fill="#38bdf8"/>
+      <rect x="21" y="31" width="4" height="4" fill="#38bdf8"/>
+      <rect x="30" y="32" width="9" height="3" fill="#c084fc"/>
     </g>
-    <circle cx="256" cy="22" r="4" fill="#67e8f9" class="led"/>
-    <text x="58" y="27" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f5f3ff">C PROGRAMMING</text>
-    <text x="58" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#a78bfa">QUEST // FUNDAMENTALS</text>
-    <text x="14" y="74" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">Pointers, syntax &amp; logic systems</text>
-    <rect x="14" y="90" width="252" height="12" rx="3" fill="#090514" stroke="#4c1d95" stroke-width="1.5"/>
-    <rect x="16" y="92" width="180" height="8" rx="2" fill="url(#barLav)" class="xp-fill"/>
-    <text x="264" y="114" text-anchor="end" font-family="ui-monospace, monospace" font-size="9.5" fill="#c4b5fd">EXPLORING</text>
+    <circle cx="256" cy="22" r="4" fill="#38bdf8" class="led"/>
+    <text x="58" y="27" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#f8fafc">C PROGRAMMING</text>
+    <text x="58" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#c084fc">QUEST // FOUNDATIONS</text>
+    <text x="14" y="74" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">Memory, pointers &amp; logic systems</text>
+    <rect x="14" y="90" width="252" height="12" rx="3" fill="#07050f" stroke="#4c1d95" stroke-width="1.5"/>
+    <rect x="16" y="92" width="190" height="8" rx="2" fill="url(#barLav)" class="xp-fill"/>
+    <text x="264" y="114" text-anchor="end" font-family="ui-monospace, monospace" font-size="9.5" fill="#c084fc">ACTIVE</text>
   </g>
 
   <!-- Card 2: Python -->
   <g transform="translate(310, 10)">
-    <rect width="280" height="122" rx="10" fill="url(#cardBg)" stroke="#a855f7" stroke-width="2" class="card-border" style="animation-delay:0.4s"/>
+    <rect width="280" height="122" rx="10" fill="url(#cardBg)" stroke="#9333ea" stroke-width="2" class="card-border" style="animation-delay:0.5s"/>
     <rect x="14" y="14" width="32" height="32" rx="6" fill="#2e1065" stroke="#c4b5fd" stroke-width="1.5"/>
     <g class="icon-bob" style="animation-delay:0.3s">
       <rect x="23" y="22" width="12" height="4" fill="#fde047"/>
       <rect x="23" y="26" width="4" height="4" fill="#fde047"/>
-      <rect x="23" y="30" width="14" height="4" fill="#67e8f9"/>
+      <rect x="23" y="30" width="14" height="4" fill="#38bdf8"/>
     </g>
-    <circle cx="256" cy="22" r="4" fill="#fde047" class="led" style="animation-delay:0.4s"/>
-    <text x="58" y="27" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f5f3ff">PYTHON</text>
-    <text x="58" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#c4b5fd">LAB // AUTOMATION &amp; AI</text>
-    <text x="14" y="74" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">Scripting, algorithms &amp; logic</text>
-    <rect x="14" y="90" width="252" height="12" rx="3" fill="#090514" stroke="#4c1d95" stroke-width="1.5"/>
-    <rect x="16" y="92" width="200" height="8" rx="2" fill="url(#barPink)" class="xp-fill"/>
-    <text x="264" y="114" text-anchor="end" font-family="ui-monospace, monospace" font-size="9.5" fill="#f472b6">EXPLORING</text>
+    <circle cx="256" cy="22" r="4" fill="#fde047" class="led" style="animation-delay:0.5s"/>
+    <text x="58" y="27" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#f8fafc">PYTHON</text>
+    <text x="58" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#c084fc">LAB // SCRIPTING &amp; AI</text>
+    <text x="14" y="74" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">Algorithms, data &amp; automation</text>
+    <rect x="14" y="90" width="252" height="12" rx="3" fill="#07050f" stroke="#4c1d95" stroke-width="1.5"/>
+    <rect x="16" y="92" width="210" height="8" rx="2" fill="url(#barPink)" class="xp-fill"/>
+    <text x="264" y="114" text-anchor="end" font-family="ui-monospace, monospace" font-size="9.5" fill="#f472b6">ACTIVE</text>
   </g>
 
   <!-- Card 3: Full Stack Development -->
   <g transform="translate(610, 10)">
-    <rect width="280" height="122" rx="10" fill="url(#cardBg)" stroke="#7c3aed" stroke-width="2" class="card-border" style="animation-delay:0.8s"/>
+    <rect width="280" height="122" rx="10" fill="url(#cardBg)" stroke="#7c3aed" stroke-width="2" class="card-border" style="animation-delay:1s"/>
     <rect x="14" y="14" width="32" height="32" rx="6" fill="#2e1065" stroke="#a78bfa" stroke-width="1.5"/>
     <g class="icon-bob" style="animation-delay:0.6s">
       <rect x="20" y="22" width="20" height="16" fill="none" stroke="#c4b5fd" stroke-width="2"/>
       <rect x="20" y="22" width="20" height="4" fill="#c4b5fd"/>
-      <rect x="23" y="29" width="6" height="3" fill="#67e8f9"/>
+      <rect x="23" y="29" width="6" height="3" fill="#38bdf8"/>
     </g>
-    <circle cx="256" cy="22" r="4" fill="#67e8f9" class="led" style="animation-delay:0.8s"/>
-    <text x="58" y="25" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#f5f3ff">FULL STACK DEV</text>
-    <text x="58" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#a78bfa">BUILD // WEB APPS</text>
+    <circle cx="256" cy="22" r="4" fill="#38bdf8" class="led" style="animation-delay:1s"/>
+    <text x="58" y="25" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#f8fafc">FULL STACK DEV</text>
+    <text x="58" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#c084fc">BUILD // WEB APPS</text>
     <text x="14" y="74" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">React, TypeScript &amp; backend</text>
-    <rect x="14" y="90" width="252" height="12" rx="3" fill="#090514" stroke="#4c1d95" stroke-width="1.5"/>
-    <rect x="16" y="92" width="215" height="8" rx="2" fill="url(#barLav)" class="xp-fill"/>
-    <text x="264" y="114" text-anchor="end" font-family="ui-monospace, monospace" font-size="9.5" fill="#67e8f9">EXPLORING</text>
+    <rect x="14" y="90" width="252" height="12" rx="3" fill="#07050f" stroke="#4c1d95" stroke-width="1.5"/>
+    <rect x="16" y="92" width="220" height="8" rx="2" fill="url(#barLav)" class="xp-fill"/>
+    <text x="264" y="114" text-anchor="end" font-family="ui-monospace, monospace" font-size="9.5" fill="#38bdf8">ACTIVE</text>
   </g>
 
   <!-- Card 4: Artificial Intelligence -->
   <g transform="translate(10, 148)">
-    <rect width="280" height="122" rx="10" fill="url(#cardBg)" stroke="#a855f7" stroke-width="2" class="card-border" style="animation-delay:1.1s"/>
+    <rect width="280" height="122" rx="10" fill="url(#cardBg)" stroke="#9333ea" stroke-width="2" class="card-border" style="animation-delay:1.5s"/>
     <rect x="14" y="14" width="32" height="32" rx="6" fill="#2e1065" stroke="#c4b5fd" stroke-width="1.5"/>
     <g class="icon-bob" style="animation-delay:0.2s">
       <rect x="28" y="21" width="4" height="18" fill="#fde047"/>
       <rect x="21" y="28" width="18" height="4" fill="#fde047"/>
     </g>
-    <circle cx="256" cy="22" r="4" fill="#f472b6" class="led" style="animation-delay:1.1s"/>
-    <text x="58" y="27" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#f5f3ff">ARTIFICIAL INTEL.</text>
-    <text x="58" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#c4b5fd">AI LAB // INNOVATION</text>
+    <circle cx="256" cy="22" r="4" fill="#f472b6" class="led" style="animation-delay:1.5s"/>
+    <text x="58" y="27" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#f8fafc">ARTIFICIAL INTEL.</text>
+    <text x="58" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#c084fc">AI LAB // INNOVATION</text>
     <text x="14" y="74" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">Smart systems &amp; automation</text>
-    <rect x="14" y="90" width="252" height="12" rx="3" fill="#090514" stroke="#4c1d95" stroke-width="1.5"/>
-    <rect x="16" y="92" width="190" height="8" rx="2" fill="url(#barPink)" class="xp-fill"/>
-    <text x="264" y="114" text-anchor="end" font-family="ui-monospace, monospace" font-size="9.5" fill="#f472b6">EXPLORING</text>
+    <rect x="14" y="90" width="252" height="12" rx="3" fill="#07050f" stroke="#4c1d95" stroke-width="1.5"/>
+    <rect x="16" y="92" width="200" height="8" rx="2" fill="url(#barPink)" class="xp-fill"/>
+    <text x="264" y="114" text-anchor="end" font-family="ui-monospace, monospace" font-size="9.5" fill="#f472b6">ACTIVE</text>
   </g>
 
   <!-- Card 5: Machine Learning -->
   <g transform="translate(310, 148)">
-    <rect width="280" height="122" rx="10" fill="url(#cardBg)" stroke="#7c3aed" stroke-width="2" class="card-border" style="animation-delay:1.5s"/>
+    <rect width="280" height="122" rx="10" fill="url(#cardBg)" stroke="#7c3aed" stroke-width="2" class="card-border" style="animation-delay:2s"/>
     <rect x="14" y="14" width="32" height="32" rx="6" fill="#2e1065" stroke="#a78bfa" stroke-width="1.5"/>
     <g class="icon-bob" style="animation-delay:0.5s">
-      <rect x="22" y="24" width="6" height="6" fill="#67e8f9"/>
+      <rect x="22" y="24" width="6" height="6" fill="#38bdf8"/>
       <rect x="32" y="24" width="6" height="6" fill="#f472b6"/>
-      <rect x="22" y="32" width="16" height="3" fill="#c4b5fd"/>
+      <rect x="22" y="32" width="16" height="3" fill="#c084fc"/>
     </g>
-    <circle cx="256" cy="22" r="4" fill="#67e8f9" class="led" style="animation-delay:1.5s"/>
-    <text x="58" y="27" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f5f3ff">MACHINE LEARNING</text>
-    <text x="58" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#a78bfa">DATA // MODELS</text>
+    <circle cx="256" cy="22" r="4" fill="#38bdf8" class="led" style="animation-delay:2s"/>
+    <text x="58" y="27" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#f8fafc">MACHINE LEARNING</text>
+    <text x="58" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#c084fc">DATA // MODELS</text>
     <text x="14" y="74" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">Patterns, data &amp; predictions</text>
-    <rect x="14" y="90" width="252" height="12" rx="3" fill="#090514" stroke="#4c1d95" stroke-width="1.5"/>
-    <rect x="16" y="92" width="185" height="8" rx="2" fill="url(#barLav)" class="xp-fill"/>
-    <text x="264" y="114" text-anchor="end" font-family="ui-monospace, monospace" font-size="9.5" fill="#c4b5fd">EXPLORING</text>
+    <rect x="14" y="90" width="252" height="12" rx="3" fill="#07050f" stroke="#4c1d95" stroke-width="1.5"/>
+    <rect x="16" y="92" width="195" height="8" rx="2" fill="url(#barLav)" class="xp-fill"/>
+    <text x="264" y="114" text-anchor="end" font-family="ui-monospace, monospace" font-size="9.5" fill="#38bdf8">ACTIVE</text>
   </g>
 
   <!-- Card 6: UI/UX Design -->
   <g transform="translate(610, 148)">
-    <rect width="280" height="122" rx="10" fill="url(#cardBg)" stroke="#a855f7" stroke-width="2" class="card-border" style="animation-delay:1.9s"/>
+    <rect width="280" height="122" rx="10" fill="url(#cardBg)" stroke="#9333ea" stroke-width="2" class="card-border" style="animation-delay:2.5s"/>
     <rect x="14" y="14" width="32" height="32" rx="6" fill="#2e1065" stroke="#c4b5fd" stroke-width="1.5"/>
     <g class="icon-bob" style="animation-delay:0.8s">
-      <rect x="26" y="22" width="8" height="4" fill="#67e8f9"/>
+      <rect x="26" y="22" width="8" height="4" fill="#38bdf8"/>
       <rect x="22" y="26" width="16" height="4" fill="#a5f3fc"/>
     </g>
-    <circle cx="256" cy="22" r="4" fill="#fde047" class="led" style="animation-delay:1.9s"/>
-    <text x="58" y="27" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f5f3ff">UI/UX DESIGN</text>
-    <text x="58" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#c4b5fd">CRAFT // INTERFACES</text>
+    <circle cx="256" cy="22" r="4" fill="#fde047" class="led" style="animation-delay:2.5s"/>
+    <text x="58" y="27" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#f8fafc">UI/UX DESIGN</text>
+    <text x="58" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#c084fc">CRAFT // INTERFACES</text>
     <text x="14" y="74" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">Dreamy layouts &amp; storytelling</text>
-    <rect x="14" y="90" width="252" height="12" rx="3" fill="#090514" stroke="#4c1d95" stroke-width="1.5"/>
-    <rect x="16" y="92" width="205" height="8" rx="2" fill="url(#barPink)" class="xp-fill"/>
-    <text x="264" y="114" text-anchor="end" font-family="ui-monospace, monospace" font-size="9.5" fill="#fde047">EXPLORING</text>
+    <rect x="14" y="90" width="252" height="12" rx="3" fill="#07050f" stroke="#4c1d95" stroke-width="1.5"/>
+    <rect x="16" y="92" width="215" height="8" rx="2" fill="url(#barPink)" class="xp-fill"/>
+    <text x="264" y="114" text-anchor="end" font-family="ui-monospace, monospace" font-size="9.5" fill="#fde047">ACTIVE</text>
   </g>
 </svg>
